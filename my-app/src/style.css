@@ -1,0 +1,517 @@
+/* RESET */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* ================= LANDING PAGE ================= */
+
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    background: url("./images/backgroundimage.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 60px 70px;
+    border-radius: 12px;
+    text-align: center;
+    color: #f2f6fb;
+}
+
+.hero-overlay h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-overlay p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #dce6ef;
+}
+
+.hero-btn {
+    display: block;
+    width: 220px;
+    margin: 12px auto;
+    padding: 14px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn.primary {
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+}
+
+.hero-btn.primary:hover {
+    background: rgba(255, 255, 255, 0.45);
+}
+
+.hero-btn.secondary {
+    color: #cfe3f3;
+}
+
+.hero-btn.secondary:hover {
+    text-decoration: underline;
+}
+
+/* ================= AUTH PAGES ================= */
+
+.auth-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background: #ffffff;
+}
+
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;   /* 🔥 THIS FIXES FAT IMAGE */
+    height: 100vh;
+    display: flex;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 45%;
+    padding: 80px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.left h1 {
+    color: #4a5f87;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.left p {
+    color: #8fa1b5;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* INPUTS */
+.input-box {
+    margin-bottom: 20px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: none;
+    background: #eaf2f9;
+    outline: none;
+    font-size: 15px;
+    color: #2d3b4f;
+}
+
+
+/* BUTTON */
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 28px;
+    border: none;
+    background: #4a5f87;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 26px 0;
+}
+
+
+/* LINKS */
+.forgot {
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.forgot a {
+    font-size: 13px;
+    color: #4a5f87;
+    text-decoration: none;
+}
+
+.signup {
+    text-align: center;
+    font-size: 14px;
+    color: #7b8fa8;
+}
+
+.signup a {
+    color: #4a5f87;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.right {
+    width: 55%;
+    background: url("./images/flower.png") center/cover no-repeat;
+}
+.left,
+.right {
+    height: 100%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .right {
+        display: none;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .hero-overlay {
+        padding: 40px 30px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 36px;
+    }
+}
+/* PHONE CARD */
+.auth-screen {
+  width: 375px;
+  min-height: 812px;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+}
+
+.landing-overlay h1 {
+  color: #eaf3ff;
+  text-align: left;
+
+  font-size: 32px;
+  margin-bottom: 0px;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+.landing-overlay h1 span {
+  font-weight: 400;
+    text-align: left;
+  font-size: 20px;
+  color: #cfe3f3;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+.landing-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 22px 0 14px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.landing-overlay {
+  padding: clamp(60px, 10vh, 100px) 28px;
+}
+
+
+/* BACK ARROW */
+.back-arrow {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/* FORM AREA */
+
+.auth-form {
+  padding: 40px 28px;
+  text-align: center;
+  background: white; /* 👈 important */
+}
+
+
+.auth-form h1 {
+  color: #4a5f87;
+  margin-bottom: 6px;
+}
+
+.auth-form p {
+  color: #8b9bb0;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+/* INPUTS */
+.auth-input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #dbe8f0;
+  font-size: 14px;
+}
+/* ================= LANDING PAGE ================= */
+
+.landing-page .auth-screen {
+  padding: 0;
+}
+
+/* BACKGROUND IMAGE */
+.landing-bg {
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* DARK OVERLAY */
+.landing-overlay {
+  background: rgba(0, 0, 0, 0.45);
+  width: 100%;
+  height: 100%;
+  padding: 60px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+/* TEXT */
+.landing-overlay h1 {
+  color: #eaf3ff;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.landing-overlay h1 span {
+  font-weight: 400;
+  font-size: 20px;
+  color: #cfe3f3;
+}
+
+/* SIGN IN BUTTON */
+.landing-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* CREATE ACCOUNT LINK */
+.landing-link {
+  color: #cfe3f3;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+  text-align: right;
+  font-size: 13px;
+  color: #4a5f87;
+  margin-bottom: 22px;
+  cursor: pointer;
+}
+
+/* BUTTON */
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 25px;
+  border: none;
+  background: #4a5f87;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* SWITCH */
+.switch {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #6f7f99;
+}
+
+.switch span {
+  color: #4a5f87;
+  font-weight: 600;
+  cursor: pointer;
+}
+.desktop-canvas {
+  min-height: 100vh;
+  background: #1c1c1c;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+}
+
+/* ================= LANDING PAGE ONLY ================= */
+
+.landing-root * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.landing-root body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    'Helvetica Neue', sans-serif;
+}
+
+/* Landing Page Container */
+.landing-root .desktop-canvas {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing-root .landing-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Auth Screen */
+.landing-root .auth-screen {
+  width: 100%;
+  max-width: 430px;
+  height: 100vh;
+  max-height: 932px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+/* Background */
+.landing-root .landing-bg {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Dark Overlay */
+.landing-root .auth-screen::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+/* Overlay Content */
+.landing-root .landing-overlay {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 500px;
+  width: 100%;
+}
+
+/* Heading */
+.landing-root .landing-overlay h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+  line-height: 1.2;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+}
+
+.landing-root .landing-overlay h1 span {
+  font-size: 1.5rem;
+  font-weight: 400;
+  display: block;
+  margin-top: 4px;
+}
+
+/* Button */
+.landing-root .landing-btn {
+  width: 100%;
+  max-width: 320px;
+  padding: 18px 32px;
+  margin-top: 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+/* Link */
+.landing-root .landing-link {
+  margin-top: 24px;
+  font-size: 1rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .landing-root .landing-overlay h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .landing-root .landing-overlay h1 {
+    font-size: 2rem;
+  }
+}
